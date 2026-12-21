@@ -1,0 +1,87 @@
+import {
+  ContactPage,
+  ContactHero,
+  HeroContent,
+  HeroLabel,
+  HeroTitle,
+  HeroDescription,
+  ContactSection,
+  ContactGrid,
+  ContactCard,
+  ContactTitle,
+  ContactValue,
+  ContactNote,
+  ContactLink,
+} from "./styles";
+
+export const metadata = {
+  title: "Contato | Abrigo de Si",
+  description: "Entre em contato com o Abrigo de Si.",
+};
+
+export default function Contact() {
+  return (
+    <ContactPage>
+      <ContactHero>
+        <HeroContent>
+          <HeroLabel>ESTAMOS AQUI PARA VOCÊ</HeroLabel>
+
+          <HeroTitle>
+            Vamos conversar?
+          </HeroTitle>
+
+          <HeroDescription>
+            Estamos disponíveis para ouvir você.
+            Entre em contato pelos nossos canais
+            de comunicação.
+          </HeroDescription>
+        </HeroContent>
+      </ContactHero>
+
+      <ContactSection>
+        <ContactGrid>
+          <ContactCard>
+            <ContactTitle>E-mail</ContactTitle>
+
+            <ContactValue>
+              contato@abrigodesi.example
+            </ContactValue>
+
+            <ContactLink href="mailto:contato@abrigodesi.example">
+              Enviar e-mail
+            </ContactLink>
+          </ContactCard>
+
+          <ContactCard>
+            <ContactTitle>Telefone</ContactTitle>
+
+            <ContactValue>
+              (00) 00000-0000
+            </ContactValue>
+
+            <ContactNote>
+              Número ilustrativo
+            </ContactNote>
+          </ContactCard>
+
+          <ContactCard>
+            <ContactTitle>Redes sociais</ContactTitle>
+
+            <ContactValue>
+              @abrigodesi
+            </ContactValue>
+
+            <ContactNote>
+              Perfil ilustrativo
+            </ContactNote>
+          </ContactCard>
+        </ContactGrid>
+
+        <ContactNote>
+          Os dados apresentados são fictícios e
+          utilizados apenas para demonstração do projeto.
+        </ContactNote>
+      </ContactSection>
+    </ContactPage>
+  );
+}
