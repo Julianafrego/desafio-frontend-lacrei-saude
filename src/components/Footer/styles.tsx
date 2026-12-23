@@ -1,7 +1,5 @@
-
 import styled from "styled-components";
 import { theme } from "@/styles/theme";
-import { Link } from "lucide-react";
 
 export const FooterContainer = styled.footer`
   width: 100%;

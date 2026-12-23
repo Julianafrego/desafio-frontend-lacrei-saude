@@ -6,7 +6,6 @@ import {
   AboutTitle,
   AboutText,
 } from "./styles";
-import Image from "next/image";
 
 export default function About() {
   return (
