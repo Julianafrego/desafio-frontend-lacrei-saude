@@ -20,7 +20,7 @@ export const QuoteContent = styled.figure`
 `;
 
 export const QuoteLabel = styled.span`
-  color: ${theme.colors.green[500]};
+  color: ${theme.colors.brand.emerald[80]};
   font-size: ${theme.typography.sizes.xs};
   font-weight: ${theme.typography.weight.extraBold};
   letter-spacing: 2px;
@@ -28,7 +28,7 @@ export const QuoteLabel = styled.span`
 `;
 
 export const QuoteMark = styled.span`
-  color: ${theme.colors.green[500]};
+  color: ${theme.colors.brand.emerald[80]};
   font-family: Georgia, serif;
   font-size: clamp(4rem, 8vw, 6rem);
   font-weight: ${theme.typography.weight.black};
@@ -37,7 +37,7 @@ export const QuoteMark = styled.span`
 
 export const QuoteText = styled.blockquote`
   max-width: 850px;
-  color: ${theme.colors.green[500]};
+  color: ${theme.colors.brand.emerald[80]};
   font-size: clamp(1.25rem, 3vw, 2rem);
   font-weight: ${theme.typography.weight.semiBold};
   line-height: 1.5;
@@ -53,7 +53,7 @@ export const QuoteAttribution = styled.figcaption`
     content: "";
     width: 28px;
     height: 2px;
-    background: ${theme.colors.green[200]};
+    background: ${theme.colors.brand.emerald[50]};
   }
 `;
 

@@ -4,7 +4,7 @@ import { theme } from "@/styles/theme";
 export const FooterContainer = styled.footer`
   width: 100%;
   padding: ${theme.spacing["2xl"]};
-  background: ${theme.colors.green[500]};
+  background: ${theme.colors.brand.emerald[80]};
   color: ${theme.colors.background};
 `;
 
@@ -35,7 +35,7 @@ export const FooterBrand = styled.div`
     font-weight: ${theme.typography.weight.extraBold};
 
     &:focus-visible {
-      outline: 3px solid ${theme.colors.green[100]};
+      outline: 3px solid ${theme.colors.brand.emerald[50]};
       outline-offset: 5px;
       border-radius: 4px;
     }

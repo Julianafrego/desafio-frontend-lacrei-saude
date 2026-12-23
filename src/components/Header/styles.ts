@@ -1,10 +1,11 @@
 import styled from "styled-components";
 import Image from "next/image";
+import { theme } from "@/styles/theme";
 
 export const HeaderContainer = styled.header`
   width: 100%;
   background: ${({ theme }) => theme.colors.background};
-  border-bottom: 1px solid #eeeeee;
+  border-bottom: 1px solid ${({ theme }) => theme.colors.system.gray[20]};
   position: sticky;
   top: 0;
   z-index: 100;
@@ -33,7 +34,7 @@ export const LogoLink = styled.a`
   align-items: center;
 
   &:focus-visible {
-    outline: 3px solid ${({ theme }) => theme.colors.green[100]};
+    outline: 3px solid ${({ theme }) => theme.colors.brand.emerald[50]};
     outline-offset: 5px;
     border-radius: 4px;
   }
@@ -59,11 +60,11 @@ export const Navigation = styled.div`
     transition: color 0.2s ease;
 
     &:hover {
-      color: ${({ theme }) => theme.colors.green[300]};
+      color: ${({ theme }) => theme.colors.brand.emerald[60]};
     }
 
     &:focus-visible {
-      outline: 3px solid ${({ theme }) => theme.colors.green[100]};
+      outline: 3px solid ${({ theme }) => theme.colors.brand.emerald[50]};
       outline-offset: 5px;
       border-radius: 4px;
     }
@@ -75,14 +76,14 @@ export const Navigation = styled.div`
 `;
 
 export const ContactButton = styled.a`
-  background: ${({ theme }) => theme.colors.green[400]};
+  background: ${({ theme }) => theme.colors.brand.emerald[70]};
   color: white !important;
   padding: 12px 24px;
   border-radius: ${({ theme }) => theme.radius.full};
   font-weight: 800 !important;
 
   &:hover {
-    background: ${({ theme }) => theme.colors.green[300]};
+    background: ${({ theme }) => theme.colors.brand.emerald[60]};
   }
 `;
 
@@ -94,7 +95,7 @@ export const MobileMenuButton = styled.button`
   border: none;
   border-radius: 8px;
   background: transparent;
-  color: ${({ theme }) => theme.colors.green[400]};
+  color: ${({ theme }) => theme.colors.brand.emerald[70]};
   align-items: center;
   justify-content: center;
   flex-direction: column;
@@ -121,7 +122,7 @@ export const MobileMenuButton = styled.button`
   }
 
   &:focus-visible {
-    outline: 3px solid ${({ theme }) => theme.colors.green[100]};
+    outline: 3px solid ${({ theme }) => theme.colors.brand.emerald[50]};
     outline-offset: 4px;
   }
 
@@ -136,7 +137,7 @@ export const MobileNavigation = styled.nav`
   gap: 20px;
   padding: 20px 24px 28px;
   background: ${({ theme }) => theme.colors.background};
-  border-top: 1px solid #eeeeee;
+  border-top: 1px solid ${({ theme }) => theme.colors.system.gray[20]};
 
   a {
     color: ${({ theme }) => theme.colors.foreground};
@@ -145,7 +146,7 @@ export const MobileNavigation = styled.nav`
     text-decoration: none;
 
     &:focus-visible {
-      outline: 3px solid ${({ theme }) => theme.colors.green[100]};
+      outline: 3px solid ${({ theme }) => theme.colors.brand.emerald[50]};
       outline-offset: 4px;
     }
   }

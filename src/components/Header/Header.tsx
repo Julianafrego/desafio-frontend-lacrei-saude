@@ -20,7 +20,7 @@ export default function Header() {
     <HeaderContainer>
       <nav aria-label="Navegação principal">
         <LogoLink href="/" aria-label="Abrigo de Si - Página inicial">
-          <Logo src="/images/logo_abrigo_de_si.webp" alt="Abrigo de Si" width={2000} height={2000} sizes="150px"/>
+          <Logo src="/images/logo_abrigo_de_si.webp" alt="Abrigo de Si" width={2000} height={2000} sizes="150px" preload/>
         </LogoLink>
 
         <Navigation>

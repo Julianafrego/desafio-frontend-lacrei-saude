@@ -4,7 +4,7 @@ import { theme } from "@/styles/theme";
 export const SpecialtiesContainer = styled.section`
   width: 100%;
   padding: 72px 24px;
-  background: ${theme.colors.green[500]};
+  background: ${theme.colors.brand.emerald[80]};
   color: ${theme.colors.background};
 `;
 

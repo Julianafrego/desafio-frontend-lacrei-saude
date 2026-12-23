@@ -10,7 +10,7 @@ export const ContactPage = styled.main`
 export const ContactHero = styled.section`
   width: 100%;
   padding: 80px 24px 10px;
-  color: ${theme.colors.green[500]};
+  color: ${theme.colors.brand.emerald[80]};
 
   @media (max-width: 768px) {
     padding: 64px 20px 30px;
@@ -25,7 +25,7 @@ export const HeroContent = styled.div`
 
 export const HeroLabel = styled.p`
   margin-bottom: 16px;
-  color: ${theme.colors.green[500]};
+  color: ${theme.colors.brand.emerald[80]};
   font-size: ${theme.typography.sizes.sm};
   font-weight: ${theme.typography.weight.extraBold};
   letter-spacing: 2px;
@@ -72,13 +72,13 @@ export const ContactCard = styled.article`
   gap: 16px;
 
   padding: 28px;
-  border: 1px solid ${theme.colors.green[100]};
+  border: 1px solid ${theme.colors.brand.emerald[50]};
   border-radius: ${theme.radius.lg};
   background: ${theme.colors.background};
 `;
 
 export const ContactTitle = styled.h2`
-  color: ${theme.colors.green[500]};
+  color: ${theme.colors.brand.emerald[80]};
   font-size: ${theme.typography.sizes.xl};
   font-weight: ${theme.typography.weight.extraBold};
 `;
@@ -93,7 +93,7 @@ export const ContactLink = styled.a`
   margin-top: auto;
   padding: 10px 16px;
   border-radius: ${theme.radius.md};
-  background: ${theme.colors.green[500]};
+  background: ${theme.colors.brand.emerald[80]};
   color: ${theme.colors.background};
   font-weight: ${theme.typography.weight.bold};
   text-decoration: none;
@@ -104,14 +104,14 @@ export const ContactLink = styled.a`
   }
 
   &:focus-visible {
-    outline: 3px solid ${theme.colors.green[200]};
+    outline: 3px solid ${theme.colors.brand.emerald[50]};
     outline-offset: 4px;
   }
 `;
 
 export const ContactNote = styled.p`
   margin-top: 24px;
-  color: ${theme.colors.green[500]};
+  color: ${theme.colors.brand.emerald[80]};
   font-size: ${theme.typography.sizes.sm};
   line-height: 1.6;
 `;
