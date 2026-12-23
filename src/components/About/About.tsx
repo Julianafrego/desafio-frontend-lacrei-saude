@@ -12,7 +12,7 @@ export default function About() {
     <AboutContainer id="sobre" aria-labelledby="about-title">
 
       <AboutImage
-        src="/images/conversa.jpg"
+        src="/images/conversa.webp"
         alt="Psicóloga e paciente mulher conversando sentadas em poltronas azuis.
         Acima das duas, um emaranhado de linhas sobre a paciente 
         se transforma em um círculo organizado sobre a psicóloga."
