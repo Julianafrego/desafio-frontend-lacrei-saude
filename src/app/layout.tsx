@@ -25,6 +25,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body>
         <StyledComponentsRegistry>
           <ThemeProvider>
+            <a href="#main-content" className="skip-link">
+              Pular para o conteúdo principal
+            </a>
             <Header />
             {children}
             <Footer/>

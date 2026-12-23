@@ -21,67 +21,69 @@ export const metadata = {
 
 export default function Contact() {
   return (
-    <ContactPage>
-      <ContactHero>
-        <HeroContent>
-          <HeroLabel>ESTAMOS AQUI PARA VOCÊ</HeroLabel>
+    <main id="main-content" tabIndex={-1}>
+      <ContactPage>
+        <ContactHero>
+          <HeroContent>
+            <HeroLabel>ESTAMOS AQUI PARA VOCÊ</HeroLabel>
 
-          <HeroTitle>
-            Vamos conversar?
-          </HeroTitle>
+            <HeroTitle>
+              Vamos conversar?
+            </HeroTitle>
 
-          <HeroDescription>
-            Estamos disponíveis para ouvir você.
-            Entre em contato pelos nossos canais
-            de comunicação.
-          </HeroDescription>
-        </HeroContent>
-      </ContactHero>
+            <HeroDescription>
+              Estamos disponíveis para ouvir você.
+              Entre em contato pelos nossos canais
+              de comunicação.
+            </HeroDescription>
+          </HeroContent>
+        </ContactHero>
 
-      <ContactSection>
-        <ContactGrid>
-          <ContactCard>
-            <ContactTitle>E-mail</ContactTitle>
+        <ContactSection>
+          <ContactGrid>
+            <ContactCard>
+              <ContactTitle>E-mail</ContactTitle>
 
-            <ContactValue>
-              contato@abrigodesi.example
-            </ContactValue>
+              <ContactValue>
+                contato@abrigodesi.example
+              </ContactValue>
 
-            <ContactLink href="mailto:contato@abrigodesi.example">
-              Enviar e-mail
-            </ContactLink>
-          </ContactCard>
+              <ContactLink href="mailto:contato@abrigodesi.example">
+                Enviar e-mail
+              </ContactLink>
+            </ContactCard>
 
-          <ContactCard>
-            <ContactTitle>Telefone</ContactTitle>
+            <ContactCard>
+              <ContactTitle>Telefone</ContactTitle>
 
-            <ContactValue>
-              (00) 00000-0000
-            </ContactValue>
+              <ContactValue>
+                (00) 00000-0000
+              </ContactValue>
 
-            <ContactNote>
-              Número ilustrativo
-            </ContactNote>
-          </ContactCard>
+              <ContactNote>
+                Número ilustrativo
+              </ContactNote>
+            </ContactCard>
 
-          <ContactCard>
-            <ContactTitle>Redes sociais</ContactTitle>
+            <ContactCard>
+              <ContactTitle>Redes sociais</ContactTitle>
 
-            <ContactValue>
-              @abrigodesi
-            </ContactValue>
+              <ContactValue>
+                @abrigodesi
+              </ContactValue>
 
-            <ContactNote>
-              Perfil ilustrativo
-            </ContactNote>
-          </ContactCard>
-        </ContactGrid>
+              <ContactNote>
+                Perfil ilustrativo
+              </ContactNote>
+            </ContactCard>
+          </ContactGrid>
 
-        <ContactNote>
-          Os dados apresentados são fictícios e
-          utilizados apenas para demonstração do projeto.
-        </ContactNote>
-      </ContactSection>
-    </ContactPage>
+          <ContactNote>
+            Os dados apresentados são fictícios e
+            utilizados apenas para demonstração do projeto.
+          </ContactNote>
+        </ContactSection>
+      </ContactPage>
+    </main>
   );
 }

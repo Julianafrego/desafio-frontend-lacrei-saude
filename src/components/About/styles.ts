@@ -63,7 +63,7 @@ export const AboutImage = styled(Image)`
   }
 `;
 
-export const AboutTitle = styled.h2`
+export const AboutTitle = styled.h1`
   max-width: 850px;
   font-size: clamp(2.5rem, 7vw, 5rem);
   font-weight: 800;
