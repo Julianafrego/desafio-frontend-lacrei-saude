@@ -43,6 +43,7 @@ export default function SpecialtyCard({
         type="button"
         aria-expanded={expanded}
         aria-controls={descriptionId}
+        aria-label={expanded ? `Ver menos sobre ${name}` : `Saiba mais sobre ${name}`}
         onClick={() => setExpanded(!expanded)}
       >
         {expanded ? "Ver menos" : "Saiba mais"}
