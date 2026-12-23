@@ -23,42 +23,42 @@ const specialties = [
     name: "Psicologia Clínica",
     shortDescription: "Acolhimento e cuidado com a saúde emocional.",
     description:
-      "Atendimento terapêutico individual para trabalhar emoções, comportamentos, relacionamentos e desafios da vida cotidiana.",
+      "A Psicologia Clínica oferece um espaço de escuta, acolhimento e acompanhamento das questões emocionais e psicológicas. Pode auxiliar no enfrentamento de dificuldades, no autoconhecimento e na construção de estratégias para promover o bem-estar, respeitando a individualidade de cada pessoa.",
     icon: <HeartHandshake size={32} />,
   },
   {
-    name: "Psiquiatria",
-    shortDescription: "Cuidado médico especializado em saúde mental.",
+    name: "Psicologia Social",
+    shortDescription: "Compreensão das relações sociais e de como elas influenciam a saúde emocional.",
     description:
-      "Avaliação, diagnóstico e acompanhamento médico de condições relacionadas à saúde mental.",
+      "A Psicologia Social considera a influência da sociedade e das relações interpessoais na experiência de cada pessoa. Aborda questões como pertencimento, preconceito e convivência, contribuindo para a compreensão dos desafios individuais e coletivos.",
     icon: <Brain size={32} />,
   },
   {
-    name: "Neuropsicologia",
-    shortDescription: "Compreensão das funções cognitivas.",
+    name: "Psicologia da Saúde",
+    shortDescription: "Cuidado com os aspectos emocionais e psicológicos relacionados à saúde.",
     description:
-      "Avaliação de aspectos como memória, atenção, linguagem e raciocínio, contribuindo para compreender dificuldades cognitivas.",
+      "A Psicologia da Saúde trabalha a relação entre aspectos emocionais, comportamentais e condições de saúde. Seu acompanhamento pode auxiliar na adaptação a tratamentos, no enfrentamento de diagnósticos e na promoção de hábitos que favoreçam a qualidade de vida.",
     icon: <BrainCircuit size={32} />,
   },
   {
-    name: "Psicopedagogia",
-    shortDescription: "Apoio nos processos de aprendizagem.",
+    name: "Neuropsicologia",
+    shortDescription: "Investigação das relações entre o funcionamento cerebral, a cognição e o comportamento.",
     description:
-      "Acompanhamento de dificuldades de aprendizagem, considerando as necessidades e o ritmo de desenvolvimento de cada pessoa.",
+      "A Neuropsicologia estuda como o funcionamento do cérebro se relaciona com habilidades como memória, atenção, linguagem e raciocínio. A avaliação neuropsicológica pode contribuir para identificar dificuldades cognitivas e orientar estratégias de acompanhamento.",
     icon: <BookOpen size={32} />,
   },
   {
-    name: "Psicologia Escolar",
-    shortDescription: "Saúde emocional nos ambientes educacionais.",
+    name: "Psicologia e Relacionamentos",
+    shortDescription: "Acompanhamento de questões emocionais e desafios nas relações interpessoais.",
     description:
-      "Atuação voltada ao bem-estar, às relações e ao desenvolvimento de estudantes e comunidades escolares.",
+      "Por meio de uma escuta acolhedora, o acompanhamento psicológico ajuda a identificar padrões de comportamento, fortalecer a comunicação e resolver conflitos. Seja em vínculos familiares, amizades ou relacionamentos amorosos, o foco é construir conexões mais saudáveis e respeitosas.",
     icon: <GraduationCap size={32} />,
   },
   {
-    name: "Orientação Profissional",
-    shortDescription: "Apoio nas escolhas acadêmicas e profissionais.",
+    name: "Psicologia e Autoconhecimento",
+    shortDescription: "Um espaço para compreender emoções, experiências e aspectos da própria identidade.",
     description:
-      "Um processo de autoconhecimento para identificar interesses, habilidades e possibilidades de carreira.",
+      "O processo de autoconhecimento permite explorar sentimentos, pensamentos, comportamentos e experiências pessoais. Com acompanhamento psicológico, a pessoa pode desenvolver maior compreensão de si, fortalecer sua autonomia e construir maneiras mais saudáveis de lidar com os desafios cotidianos.",
     icon: <Compass size={32} />,
   },
 ];
@@ -74,8 +74,9 @@ export default function Specialties() {
         </SpecialtiesTitle>
 
         <SpecialtiesDescription>
-          Um olhar atento para cada fase da sua jornada,
-          respeitando suas necessidades e individualidades.
+        Cada pessoa tem necessidades e histórias diferentes. 
+        Conhecer as áreas de atuação dos profissionais 
+        pode ajudar na busca por um acompanhamento adequado.
         </SpecialtiesDescription>
 
         <SpecialtiesGrid>

@@ -26,15 +26,14 @@ export default function About() {
         </AboutTitle>
 
         <AboutText>
-          O Abrigo de Si nasce da ideia de que toda
-          pessoa merece ser acolhida, respeitada e
-          cuidada.
+        Acreditamos que toda pessoa merece receber atendimento em saúde 
+        com respeito e acolhimento.
         </AboutText>
 
         <AboutText>
-          Acreditamos em uma saúde mais humana e
-          acessível, onde o respeito e a escuta caminham 
-          junto com o cuidado.
+        A Lacrei Saúde promove conexões entre pessoas LGBTQIAPN+ 
+        e profissionais de saúde qualificados, 
+        contribuindo para experiências de cuidado mais seguras e respeitosas.  
         </AboutText>
       </AboutContent>      
     </AboutContainer>

@@ -14,8 +14,8 @@ export default function Footer() {
     <FooterContainer>
       <FooterContent>
         <FooterBrand>
-          <Link href="/" aria-label="Abrigo de Si - Página inicial">
-            Abrigo de Si
+          <Link href="/" aria-label="Lacrei Saúde - Página inicial">
+            Lacrei Saúde
           </Link>
 
           <FooterDescription>
@@ -27,7 +27,7 @@ export default function Footer() {
 
       <FooterBottom>
         <FooterCopyright>
-          © {new Date().getFullYear()} Abrigo de Si.
+          © {new Date().getFullYear()} Lacrei Saúde.
           Todos os direitos reservados.
         </FooterCopyright>
 

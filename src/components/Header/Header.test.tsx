@@ -17,7 +17,7 @@ describe("Header", () => {
 
     expect(
       screen.getByRole("link", {
-        name: "Abrigo de Si - Página inicial",
+        name: "Lacrei Saúde - Página inicial",
       })
     ).toHaveAttribute("href", "/");
 

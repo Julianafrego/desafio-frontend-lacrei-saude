@@ -15,7 +15,7 @@ const nunito = Nunito({
 
 
 export const metadata: Metadata = {
-  title: "Abrigo de Si | Cuidado que acolhe",
+  title: "Lacrei Saúde | Cuidado que acolhe",
   description: "Um espaço de acolhimento, respeito e cuidado com a saúde.",
 };
 

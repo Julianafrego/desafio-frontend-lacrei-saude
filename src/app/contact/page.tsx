@@ -15,8 +15,8 @@ import {
 } from "./styles";
 
 export const metadata = {
-  title: "Contato | Abrigo de Si",
-  description: "Entre em contato com o Abrigo de Si.",
+  title: "Contato | Lacrei Saúde",
+  description: "Entre em contato com o Lacrei Saúde.",
 };
 
 export default function Contact() {
