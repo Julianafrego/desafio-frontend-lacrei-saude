@@ -45,7 +45,7 @@ export default function Contact() {
               <ContactTitle>E-mail</ContactTitle>
 
               <ContactValue>
-                contato@abrigodesi.example
+                contato@lacreisaude.com.br
               </ContactValue>
 
               <ContactLink href="mailto:contato@abrigodesi.example">
@@ -69,12 +69,8 @@ export default function Contact() {
               <ContactTitle>Redes sociais</ContactTitle>
 
               <ContactValue>
-                @abrigodesi
+                @lacreisaude
               </ContactValue>
-
-              <ContactNote>
-                Perfil ilustrativo
-              </ContactNote>
             </ContactCard>
           </ContactGrid>
 
