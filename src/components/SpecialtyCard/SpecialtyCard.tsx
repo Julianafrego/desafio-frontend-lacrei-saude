@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useId } from "react";
 import {
   Card,
   CardIcon,
@@ -25,9 +25,7 @@ export default function SpecialtyCard({
 }: SpecialtyCardProps) {
   const [expanded, setExpanded] = useState(false);
 
-  const descriptionId = `specialty-${name
-    .toLowerCase()
-    .replace(/\s+/g, "-")}`;
+  const descriptionId = useId();
 
   return (
     <Card>
@@ -37,12 +35,10 @@ export default function SpecialtyCard({
 
       <CardDescription>{shortDescription}</CardDescription>
 
-      {expanded && (
-        <ExpandedDescription id={descriptionId} hidden={!expanded}>
+      <ExpandedDescription id={descriptionId} hidden={!expanded}>
           {description}
-        </ExpandedDescription>
-      )}
-
+      </ExpandedDescription>
+        
       <ExpandButton
         type="button"
         aria-expanded={expanded}
