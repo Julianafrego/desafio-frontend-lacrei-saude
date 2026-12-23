@@ -20,7 +20,7 @@ export default function Header() {
     <HeaderContainer>
       <nav aria-label="Navegação principal">
         <LogoLink href="/" aria-label="Lacrei Saúde - Página inicial">
-          <Logo src="/images/logo_abrigo_de_si.webp" alt="Lacrei Saúde" width={2000} height={2000} sizes="150px" preload/>
+          <Logo src="/images/logo.webp" alt="Lacrei Saúde" width={2000} height={2000} sizes="150px" preload/>
         </LogoLink>
 
         <Navigation>
