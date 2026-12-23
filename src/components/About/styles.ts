@@ -1,6 +1,7 @@
 
 import styled from "styled-components";
 import { theme } from "@/styles/theme";
+import Image from "next/image";
 
 export const AboutContainer = styled.section`
   width: 100%;
@@ -45,7 +46,7 @@ export const AboutContent = styled.div`
   }
 `;
 
-export const AboutImage = styled.img`
+export const AboutImage = styled(Image)`
   display: block;
   width: 200px;
   height: 200px;

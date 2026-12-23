@@ -1,5 +1,6 @@
 import { theme } from "@/styles/theme";
 import styled from "styled-components";
+import Image from "next/image";
 
 export const HeaderContainer = styled.header`
   width: 100%;
@@ -40,9 +41,9 @@ export const LogoLink = styled.a`
 `;
 
 
-export const Logo = styled.img`
-  width: 150px;
-  height: auto;
+export const Logo = styled(Image)`
+  width: 100px;
+  height: 100px;
   object-fit: contain;
 `;
 
