@@ -162,10 +162,10 @@ Durante o desenvolvimento, foram considerados os seguintes aspectos:
 
 Resultados reais da avaliação realizada:
 
-| Métrica | Resultado | Critério do desafio |
-|---|---:|---:|
-| Acessibilidade | 90/100 | ≥ 90 |
-| Performance | 78/100 | ≥ 80 |
+| Métrica | Resultado | 
+|---|---:|
+| Acessibilidade | 90/100 |
+| Performance | 78/100 |
 
 ## Uso de inteligência artificial
 
