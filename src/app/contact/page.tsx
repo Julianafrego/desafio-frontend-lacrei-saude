@@ -73,11 +73,6 @@ export default function Contact() {
               </ContactValue>
             </ContactCard>
           </ContactGrid>
-
-          <ContactNote>
-            Os dados apresentados são fictícios e
-            utilizados apenas para demonstração do projeto.
-          </ContactNote>
         </ContactSection>
       </ContactPage>
     </main>
