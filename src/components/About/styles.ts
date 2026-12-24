@@ -5,7 +5,7 @@ import Image from "next/image";
 export const AboutContainer = styled.section`
   width: 100%;
   background: ${theme.colors.background};
-  color: ${({ theme }) => theme.colors.brand.emerald[80]};
+  color: ${theme.colors.brand.emerald[80]};
   padding: 48px 24px;
 
   display: flex;
