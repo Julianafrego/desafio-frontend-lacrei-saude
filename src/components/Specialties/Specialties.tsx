@@ -1,10 +1,15 @@
+"use client";
+
 import {
   HeartHandshake,
-  Brain,
+  UsersRound,
+  HeartPulse,
   BrainCircuit,
-  BookOpen,
-  GraduationCap,
+  MessagesSquare,
   Compass,
+  Stethoscope,
+  Brain,
+  Activity,
 } from "lucide-react";
 
 import SpecialtyCard from "../SpecialtyCard/SpecialtyCard";
@@ -31,28 +36,28 @@ const specialties = [
     shortDescription: "Compreensão das relações sociais e de como elas influenciam a saúde emocional.",
     description:
       "A Psicologia Social considera a influência da sociedade e das relações interpessoais na experiência de cada pessoa. Aborda questões como pertencimento, preconceito e convivência, contribuindo para a compreensão dos desafios individuais e coletivos.",
-    icon: <Brain size={32} />,
+    icon: <UsersRound size={32} />,
   },
   {
     name: "Psicologia da Saúde",
     shortDescription: "Cuidado com os aspectos emocionais e psicológicos relacionados à saúde.",
     description:
       "A Psicologia da Saúde trabalha a relação entre aspectos emocionais, comportamentais e condições de saúde. Seu acompanhamento pode auxiliar na adaptação a tratamentos, no enfrentamento de diagnósticos e na promoção de hábitos que favoreçam a qualidade de vida.",
-    icon: <BrainCircuit size={32} />,
+    icon: <HeartPulse size={32} />,
   },
   {
     name: "Neuropsicologia",
     shortDescription: "Investigação das relações entre o funcionamento cerebral, a cognição e o comportamento.",
     description:
       "A Neuropsicologia estuda como o funcionamento do cérebro se relaciona com habilidades como memória, atenção, linguagem e raciocínio. A avaliação neuropsicológica pode contribuir para identificar dificuldades cognitivas e orientar estratégias de acompanhamento.",
-    icon: <BookOpen size={32} />,
+    icon: <BrainCircuit size={32} />,
   },
   {
     name: "Psicologia e Relacionamentos",
     shortDescription: "Acompanhamento de questões emocionais e desafios nas relações interpessoais.",
     description:
       "Por meio de uma escuta acolhedora, o acompanhamento psicológico ajuda a identificar padrões de comportamento, fortalecer a comunicação e resolver conflitos. Seja em vínculos familiares, amizades ou relacionamentos amorosos, o foco é construir conexões mais saudáveis e respeitosas.",
-    icon: <GraduationCap size={32} />,
+    icon: <MessagesSquare size={32} />,
   },
   {
     name: "Psicologia e Autoconhecimento",
@@ -60,6 +65,27 @@ const specialties = [
     description:
       "O processo de autoconhecimento permite explorar sentimentos, pensamentos, comportamentos e experiências pessoais. Com acompanhamento psicológico, a pessoa pode desenvolver maior compreensão de si, fortalecer sua autonomia e construir maneiras mais saudáveis de lidar com os desafios cotidianos.",
     icon: <Compass size={32} />,
+  },
+  {
+    name: "Psiquiatria Geral",
+    shortDescription: "Avaliação e acompanhamento especializado em saúde mental.",
+    description:
+      "Considera aspectos emocionais, comportamentais e clínicos, podendo incluir tratamento medicamentoso quando indicado.",
+    icon: <Stethoscope size={32} />,
+  },
+  {
+    name: "Psiquiatria voltada para Transtornos de Humos",
+    shortDescription: "Acompanhamento de condições que afetam o humor e o equilíbrio emocional.",
+    description:
+      "Inclui o cuidado de pessoas com depressão, transtorno bipolar e outras alterações persistentes do humor.",
+    icon: <Brain size={32} />,
+  },
+  {
+    name: "Psiquiatria voltada para Transtornos de Ansiedade",
+    shortDescription: "Acompanhamento de condições que afetam o humor e o equilíbrio emocional.",
+    description:
+      "Acompanhamento de sintomas como preocupação excessiva, crises de ansiedade e impactos na rotina e no bem-estar.",
+    icon: <Activity size={32} />,
   },
 ];
 
