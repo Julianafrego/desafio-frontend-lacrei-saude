@@ -1,6 +1,7 @@
 import styled from "styled-components";
 import Image from "next/image";
 import { theme } from "@/styles/theme";
+import Link from "next/link";
 
 export const HeaderContainer = styled.header`
   width: 100%;
@@ -29,7 +30,7 @@ export const HeaderContainer = styled.header`
   }
 `;
 
-export const LogoLink = styled.a`
+export const LogoLink = styled(Link)`
   display: inline-flex;
   align-items: center;
 
@@ -83,7 +84,7 @@ export const Navigation = styled.div`
   }
 `;
 
-export const ContactButton = styled.a`
+export const ContactButton = styled(Link)`
   background: ${({ theme }) => theme.colors.brand.emerald[70]};
   color: white !important;
   padding: 12px 24px;
