@@ -167,6 +167,19 @@ Resultados reais da avaliação realizada:
 | Acessibilidade | 90/100 |
 | Performance | 78/100 |
 
+## Integração Contínua (CI)
+
+O projeto utiliza GitHub Actions para automatizar
+verificações de qualidade a cada push na branch
+main e em pull requests direcionados a ela.
+
+O workflow executa:
+
+- Instalação das dependências com npm ci;
+- Análise estática com ESLint;
+- Execução dos testes unitários com Vitest;
+- Build de produção com Next.js.
+
 ## Uso de inteligência artificial
 
 O ChatGPT foi utilizado como ferramenta de apoio durante o desenvolvimento, principalmente para:
