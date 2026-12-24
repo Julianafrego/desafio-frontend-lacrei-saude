@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import {
   HeartHandshake,
   UsersRound,
@@ -21,11 +22,25 @@ import {
   SpecialtiesTitle,
   SpecialtiesDescription,
   SpecialtiesGrid,
+  FilterGroup,
+  FilterButton,
+
 } from "./styles";
 
-const specialties = [
+type SpecialtyCategory = "Psicologia" | "Psiquiatria";
+
+interface Specialty {
+  name: string;
+  category: SpecialtyCategory;
+  shortDescription: string;
+  description: string;
+  icon: React.ReactNode;
+}
+
+const specialties: Specialty[] = [
   {
     name: "Psicologia Clínica",
+    category: "Psicologia",
     shortDescription: "Acolhimento e cuidado com a saúde emocional.",
     description:
       "A Psicologia Clínica oferece um espaço de escuta, acolhimento e acompanhamento das questões emocionais e psicológicas. Pode auxiliar no enfrentamento de dificuldades, no autoconhecimento e na construção de estratégias para promover o bem-estar, respeitando a individualidade de cada pessoa.",
@@ -33,6 +48,7 @@ const specialties = [
   },
   {
     name: "Psicologia Social",
+    category: "Psicologia",
     shortDescription: "Compreensão das relações sociais e de como elas influenciam a saúde emocional.",
     description:
       "A Psicologia Social considera a influência da sociedade e das relações interpessoais na experiência de cada pessoa. Aborda questões como pertencimento, preconceito e convivência, contribuindo para a compreensão dos desafios individuais e coletivos.",
@@ -40,6 +56,7 @@ const specialties = [
   },
   {
     name: "Psicologia da Saúde",
+    category: "Psicologia",
     shortDescription: "Cuidado com os aspectos emocionais e psicológicos relacionados à saúde.",
     description:
       "A Psicologia da Saúde trabalha a relação entre aspectos emocionais, comportamentais e condições de saúde. Seu acompanhamento pode auxiliar na adaptação a tratamentos, no enfrentamento de diagnósticos e na promoção de hábitos que favoreçam a qualidade de vida.",
@@ -47,6 +64,7 @@ const specialties = [
   },
   {
     name: "Neuropsicologia",
+    category: "Psicologia",
     shortDescription: "Investigação das relações entre o funcionamento cerebral, a cognição e o comportamento.",
     description:
       "A Neuropsicologia estuda como o funcionamento do cérebro se relaciona com habilidades como memória, atenção, linguagem e raciocínio. A avaliação neuropsicológica pode contribuir para identificar dificuldades cognitivas e orientar estratégias de acompanhamento.",
@@ -54,6 +72,7 @@ const specialties = [
   },
   {
     name: "Psicologia e Relacionamentos",
+    category: "Psicologia",
     shortDescription: "Acompanhamento de questões emocionais e desafios nas relações interpessoais.",
     description:
       "Por meio de uma escuta acolhedora, o acompanhamento psicológico ajuda a identificar padrões de comportamento, fortalecer a comunicação e resolver conflitos. Seja em vínculos familiares, amizades ou relacionamentos amorosos, o foco é construir conexões mais saudáveis e respeitosas.",
@@ -61,6 +80,7 @@ const specialties = [
   },
   {
     name: "Psicologia e Autoconhecimento",
+    category: "Psicologia",
     shortDescription: "Um espaço para compreender emoções, experiências e aspectos da própria identidade.",
     description:
       "O processo de autoconhecimento permite explorar sentimentos, pensamentos, comportamentos e experiências pessoais. Com acompanhamento psicológico, a pessoa pode desenvolver maior compreensão de si, fortalecer sua autonomia e construir maneiras mais saudáveis de lidar com os desafios cotidianos.",
@@ -68,20 +88,23 @@ const specialties = [
   },
   {
     name: "Psiquiatria Geral",
+    category: "Psiquiatria",
     shortDescription: "Avaliação e acompanhamento especializado em saúde mental.",
     description:
       "Considera aspectos emocionais, comportamentais e clínicos, podendo incluir tratamento medicamentoso quando indicado.",
     icon: <Stethoscope size={32} />,
   },
   {
-    name: "Psiquiatria voltada para Transtornos de Humos",
+    name: "Psiquiatria: Transtornos do Humor",
+    category: "Psiquiatria",
     shortDescription: "Acompanhamento de condições que afetam o humor e o equilíbrio emocional.",
     description:
       "Inclui o cuidado de pessoas com depressão, transtorno bipolar e outras alterações persistentes do humor.",
     icon: <Brain size={32} />,
   },
   {
-    name: "Psiquiatria voltada para Transtornos de Ansiedade",
+    name: "Psiquiatria: Transtornos de Ansiedade",
+    category: "Psiquiatria",
     shortDescription: "Acompanhamento de condições que afetam o humor e o equilíbrio emocional.",
     description:
       "Acompanhamento de sintomas como preocupação excessiva, crises de ansiedade e impactos na rotina e no bem-estar.",
@@ -90,6 +113,15 @@ const specialties = [
 ];
 
 export default function Specialties() {
+
+  const [selectedCategory, setSelectedCategory] =
+    useState<SpecialtyCategory | "Todas">("Todas");
+
+  const filteredSpecialties = specialties.filter(
+    (specialty) =>
+      selectedCategory === "Todas" ||
+      specialty.category === selectedCategory
+  );
   return (
     <SpecialtiesContainer id="especialidades" aria-labelledby="specialties-title">
       <SpecialtiesContent>
@@ -105,11 +137,34 @@ export default function Specialties() {
         pode ajudar na busca por um acompanhamento adequado.
         </SpecialtiesDescription>
 
+        <FilterGroup
+          role="group"
+          aria-label="Filtrar especialidades por área"
+        >
+          {(["Todas", "Psicologia", "Psiquiatria"] as const).map(
+            (category) => (
+              <FilterButton
+                key={category}
+                type="button"
+                $active={selectedCategory === category}
+                aria-pressed={selectedCategory === category}
+                onClick={() => setSelectedCategory(category)}
+              >
+                {category === "Todas" ? "Todas as áreas" : category}
+              </FilterButton>
+            )
+          )}
+        </FilterGroup>
+
         <SpecialtiesGrid>
-          {specialties.map((specialty) => (
+          {filteredSpecialties.map((specialty) => (
             <SpecialtyCard
               key={specialty.name}
-              {...specialty}
+              name={specialty.name}
+              category={specialty.category}
+              shortDescription={specialty.shortDescription}
+              description={specialty.description}
+              icon={specialty.icon}
             />
           ))}
         </SpecialtiesGrid>

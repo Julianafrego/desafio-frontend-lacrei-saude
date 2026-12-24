@@ -55,3 +55,49 @@ export const SpecialtiesGrid = styled.div`
     gap: 24px;
   }
 `;
+
+
+export const FilterGroup = styled.div`
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 24px 0 32px;
+`;
+
+export const FilterButton = styled.button<{ $active: boolean }>`
+  padding: 10px 20px;
+  border: 1px solid ${theme.colors.brand.emerald[70]};
+  border-radius: ${theme.radius.full};
+
+  background: ${({ $active }) =>
+    $active
+      ? theme.colors.brand.emerald[80]
+      : theme.colors.background};
+
+  color: ${({ $active }) =>
+    $active
+      ? theme.colors.background
+      : theme.colors.brand.emerald[80]};
+
+  font-family: inherit;
+  font-size: ${theme.typography.sizes.md};
+  font-weight: ${theme.typography.weight.bold};
+  cursor: pointer;
+
+  transition: background 0.2s ease, color 0.2s ease;
+
+  &:hover {
+    background: ${({ $active }) =>
+      $active
+        ? theme.colors.brand.emerald[70]
+        : theme.colors.brand.emerald[10]};
+  }
+
+  &:focus-visible {
+    outline: none;
+    box-shadow:
+      0 0 0 3px ${theme.colors.focus.indicator},
+      0 0 0 6px ${theme.colors.focus.assistant};
+  }
+`;

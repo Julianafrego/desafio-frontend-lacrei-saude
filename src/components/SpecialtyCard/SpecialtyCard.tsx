@@ -10,8 +10,11 @@ import {
   ExpandButton,
 } from "./styles";
 
+type SpecialtyCategory = "Psicologia" | "Psiquiatria";
+
 interface SpecialtyCardProps {
   name: string;
+  category: SpecialtyCategory;
   shortDescription: string;
   description: string;
   icon: React.ReactNode;
