@@ -167,6 +167,19 @@ Resultados reais da avaliação realizada:
 | Acessibilidade | 90/100 |
 | Performance | 78/100 |
 
+## Testes de acessibilidade
+
+Foi realizada uma verificação manual com leitor de tela no Ubuntu, utilizando navegação por teclado.
+
+Foram verificados:
+- Leitura dos títulos e conteúdos das seções;
+- Anúncio das transições entre seções, indicando a saída da seção atual e a passagem para outra região do conteúdo;
+- Identificação de links e botões;
+- Anúncio do estado dos filtros;
+- Identificação dos títulos e conteúdos dos cards;
+- Anúncio da alteração de estado dos botões de expansão;
+- Acesso ao conteúdo expandido durante a navegação.
+
 ## Integração Contínua (CI)
 
 O projeto utiliza GitHub Actions para automatizar
