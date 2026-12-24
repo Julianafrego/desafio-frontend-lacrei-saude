@@ -3,6 +3,11 @@ export const theme = {
     background: "#FFFFFF",
     foreground: "#131313",
 
+    focus: {
+      indicator: "#B95113",
+      assistant: "#FFFFFF",
+    },
+
     brand: {
       emerald: {
         10: "#DFF2ED",

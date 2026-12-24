@@ -42,8 +42,11 @@ a {
   transform: translateY(-200%);
 }
 
-.skip-link:focus {
+.skip-link:focus-visible {
   transform: translateY(0);
-  outline: 3px solid #29a480;
-  outline-offset: 3px;
+  outline: none;
+  border-radius: 8px;
+  box-shadow:
+    0 0 0 3px var(--focus-assistant, #ffffff),
+    0 0 0 6px var(--focus-indicator, #B95113);
 }

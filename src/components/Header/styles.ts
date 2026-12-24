@@ -33,11 +33,15 @@ export const LogoLink = styled.a`
   display: inline-flex;
   align-items: center;
 
+
   &:focus-visible {
-    outline: 3px solid ${({ theme }) => theme.colors.brand.emerald[50]};
-    outline-offset: 5px;
-    border-radius: 4px;
-  }
+    outline: none;
+    border-radius: ${theme.radius.md};
+
+    box-shadow:
+      0 0 0 3px ${theme.colors.focus.assistant},
+      0 0 0 6px ${theme.colors.focus.indicator};
+  }   
 `;
 
 
@@ -63,11 +67,15 @@ export const Navigation = styled.div`
       color: ${({ theme }) => theme.colors.brand.emerald[60]};
     }
 
+
     &:focus-visible {
-      outline: 3px solid ${({ theme }) => theme.colors.brand.emerald[50]};
-      outline-offset: 5px;
-      border-radius: 4px;
-    }
+      outline: none;
+      border-radius: ${theme.radius.md};
+
+      box-shadow:
+        0 0 0 3px ${theme.colors.focus.assistant},
+        0 0 0 6px ${theme.colors.focus.indicator};
+    }   
   }
 
   @media (max-width: 768px) {
@@ -121,10 +129,16 @@ export const MobileMenuButton = styled.button`
     transform: translateY(-7px) rotate(-45deg);
   }
 
+
   &:focus-visible {
-    outline: 3px solid ${({ theme }) => theme.colors.brand.emerald[50]};
-    outline-offset: 4px;
-  }
+    outline: none;
+    border-radius: ${theme.radius.md};
+
+    box-shadow:
+      0 0 0 3px ${theme.colors.focus.assistant},
+      0 0 0 6px ${theme.colors.focus.indicator};
+  }   
+
 
   @media (max-width: 768px) {
     display: flex;
@@ -146,8 +160,12 @@ export const MobileNavigation = styled.nav`
     text-decoration: none;
 
     &:focus-visible {
-      outline: 3px solid ${({ theme }) => theme.colors.brand.emerald[50]};
-      outline-offset: 4px;
-    }
+      outline: none;
+      border-radius: ${theme.radius.md};
+
+      box-shadow:
+        0 0 0 3px ${theme.colors.focus.assistant},
+        0 0 0 6px ${theme.colors.focus.indicator};
+    }   
   }
 `;

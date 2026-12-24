@@ -67,9 +67,13 @@ export const ExpandButton = styled.button`
   }
 
 
+
   &:focus-visible {
-    outline: 3px solid ${theme.colors.brand.emerald[50]};
-    outline-offset: 4px;
-    border-radius: 4px;
-  }
+    outline: none;
+    border-radius: ${theme.radius.md};
+
+    box-shadow:
+      0 0 0 3px ${theme.colors.focus.assistant},
+      0 0 0 6px ${theme.colors.focus.indicator};
+  }   
 `;
