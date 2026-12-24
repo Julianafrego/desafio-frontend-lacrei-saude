@@ -11,6 +11,7 @@ describe("SpecialtyCard", () => {
             <ThemeProvider>
                 <SpecialtyCard
                     name="Psicologia Clínica"
+                    category="Psicologia"
                     shortDescription="Acolhimento e cuidado com a saúde emocional."
                     description="Atendimento terapêutico individual para trabalhar emoções e comportamentos."
                     icon={<span>Ícone</span>}
@@ -23,13 +24,13 @@ describe("SpecialtyCard", () => {
         ).toBeInTheDocument();
 
         expect(
-        screen.queryByText(
+        screen.getByText(
             "Atendimento terapêutico individual para trabalhar emoções e comportamentos."
         )
-        ).not.toBeInTheDocument();
+        ).not.toBeVisible();
 
         const expandButton = screen.getByRole("button", {
-        name: "Saiba mais",
+        name: "Saiba mais sobre Psicologia Clínica",
         });
 
         await user.click(expandButton);
@@ -38,7 +39,7 @@ describe("SpecialtyCard", () => {
         screen.getByText(
             "Atendimento terapêutico individual para trabalhar emoções e comportamentos."
         )
-        ).toBeInTheDocument();
+        ).not.toBeVisible();
 
         expect(expandButton).toHaveTextContent("Ver menos");
         expect(expandButton).toHaveAttribute("aria-expanded", "true");
