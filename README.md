@@ -1,42 +1,58 @@
-# Abrigo de Si 💚
+# Lacrei Saúde 💚 — Desafio Front-end
 
-## 🌿 Sobre o projeto
+## Sobre o projeto
 
-O **Abrigo de Si** é um projeto de interface web voltado à apresentação de serviços relacionados à saúde mental e ao bem-estar. A proposta é transmitir acolhimento, tranquilidade e confiança por meio de uma experiência digital simples, intuitiva e acessível.
+Este projeto foi desenvolvido como parte do **Desafio Técnico de Front-end da Lacrei Saúde**, com o objetivo de construir uma interface web responsiva, acessível e alinhada à identidade visual da organização.
 
-A aplicação conta com duas páginas principais:
+A proposta é apresentar uma experiência digital de acolhimento, respeito e cuidado, considerando a importância de conectar pessoas LGBTQIAPN+ a profissionais de saúde qualificados e contribuir para experiências de atendimento mais seguras e respeitosas.
 
-- **Página inicial:** apresenta a proposta do projeto, sua mensagem de acolhimento e as especialidades disponíveis.
-- **Página de contato:** disponibiliza informações de contato ilustrativas e formas de comunicação.
+A implementação é um **protótipo demonstrativo desenvolvido para fins do desafio técnico**, não sendo uma aplicação oficial da plataforma Lacrei Saúde nem oferecendo serviços reais de agendamento ou atendimento.
 
-O projeto foi desenvolvido com foco em responsividade, acessibilidade, organização dos componentes e experiência da pessoa usuária.
+A aplicação possui duas rotas principais:
 
-## 🎨 Decisões visuais e técnicas
+- **Página inicial (`/`):** apresenta a proposta, a mensagem institucional, as especialidades e os conteúdos de acolhimento.
+- **Página de contato (`/contact`):** apresenta informações e orientações de contato em uma interface dedicada.
 
-A identidade visual foi pensada para transmitir calma, leveza e acolhimento, considerando que o projeto aborda serviços de saúde mental.
+## Funcionalidades e interações
 
-As principais decisões foram:
+A interface possui os seguintes recursos interativos:
 
-- **Cores:** utilização de tons de verde, seguindo a identidade visual proposta no desafio e buscando transmitir tranquilidade e equilíbrio.
-- **Tipografia:** utilização da fonte Nunito, que contribui para uma interface amigável e de fácil leitura.
-- **Layout:** organização limpa e objetiva, priorizando as informações mais relevantes e evitando excesso de elementos visuais.
-- **Conteúdo:** inclusão de uma citação da Organização Mundial da Saúde (OMS), reforçando a importância de compreender a saúde como um estado de bem-estar físico, mental e social, e não apenas como ausência de doenças.
-- **Responsividade:** adaptação dos elementos para diferentes tamanhos de tela, priorizando uma experiência consistente em dispositivos móveis e desktops.
+| Elemento | Funcionalidade |
+|---|---|
+| Logo Lacrei Saúde | Permite retornar à página inicial. |
+| Navegação principal | Permite acessar o início, a seção de especialidades e a página de contato. |
+| Menu mobile | Abre e fecha a navegação em dispositivos menores. Também pode ser fechado pela tecla `Escape`, com retorno do foco ao botão. |
+| Filtros de especialidades | Permitem filtrar os cards por categoria ou visualizar todas as especialidades. |
+| Cards de especialidades | Permitem expandir e recolher as descrições de cada especialidade. |
+| Botão Contate-nos | Direciona à página de contato. |
+| Skip link | Permite que pessoas que utilizam teclado pulem a navegação e acessem diretamente o conteúdo principal. |
 
-Na implementação, foram utilizados componentes reutilizáveis, estilização com Styled-Components e recursos semânticos do HTML para contribuir com a organização e acessibilidade da aplicação.
+## Identidade visual e decisões de implementação
 
-## 🛠️ Tecnologias utilizadas
+A interface foi adaptada para utilizar a identidade visual da Lacrei Saúde e referências de tokens do **Marsha Design System**.
 
-- **Next.js 16** — framework React com App Router.
-- **React 19** — construção da interface por componentes.
-- **TypeScript** — tipagem estática.
-- **Styled-Components** — estilização dos componentes.
-- **Lucide React** — biblioteca de ícones.
-- **Vitest** — execução dos testes unitários.
-- **React Testing Library** — testes dos componentes e interações.
-- **Jest DOM** — extensões de asserções para testes de interface.
+Principais decisões:
 
-## 🚀 Como executar o projeto localmente
+- **Paleta de cores:** utilização de tons da família Brand Emerald e cores de suporte do sistema, seguindo os tokens visuais adotados na implementação.
+- **Tipografia:** utilização da família Nunito, carregada por meio de `next/font/google`.
+- **Componentização:** organização da interface em componentes reutilizáveis, facilitando manutenção e consistência visual.
+- **Responsividade:** abordagem mobile-first, com adaptações para diferentes dimensões de tela.
+- **Acessibilidade:** utilização de HTML semântico, navegação por teclado, atributos ARIA, textos alternativos e indicadores de foco.
+
+## Tecnologias utilizadas
+
+- **Next.js 16:** framework React com App Router.
+- **React 19:** construção da interface por componentes.
+- **TypeScript:** tipagem estática.
+- **Styled-Components:** estilização e organização dos estilos dos componentes.
+- **Next/Image:** otimização e dimensionamento de imagens.
+- **Next Font:** carregamento e otimização da tipografia Nunito.
+- **Lucide React:** biblioteca de ícones.
+- **Vitest:** execução dos testes unitários.
+- **React Testing Library:** testes de componentes e interações.
+- **Jest DOM:** extensões de asserções para testes de interface.
+
+## Como executar localmente
 
 ### Pré-requisitos
 
@@ -50,7 +66,7 @@ Na implementação, foram utilizados componentes reutilizáveis, estilização c
 git clone https://github.com/Julianafrego/desafio-frontend-lacrei-saude.git
 ```
 
-### 2. Acesse a pasta do projeto
+### 2. Acesse a pasta
 
 ```bash
 cd desafio-frontend-lacrei-saude
@@ -62,31 +78,30 @@ cd desafio-frontend-lacrei-saude
 npm install
 ```
 
-### 4. Execute a aplicação em desenvolvimento
+### 4. Execute em desenvolvimento
 
 ```bash
 npm run dev
 ```
 
-A aplicação estará disponível em:
+A aplicação estará disponível em `http://localhost:3000`.
 
-```text
-http://localhost:3000
-```
+## Testes
 
-## 🧪 Testes
+Os testes unitários foram desenvolvidos utilizando Vitest e React Testing Library.
 
-Os testes unitários foram desenvolvidos utilizando Vitest e React Testing Library, contemplando três componentes da aplicação:
+A cobertura atual contempla quatro arquivos de teste:
 
-| Componente | Verificação realizada |
+| Componente | Verificações |
 |---|---|
-| Header | Verificação da renderização dos links de navegação. |
-| About | Verificação da renderização da imagem e do conteúdo da seção. |
-| SpecialtyCard | Verificação da apresentação do conteúdo e da interação de expansão e recolhimento da descrição. |
+| Header | Renderização dos links de navegação e fechamento do menu mobile com a tecla Escape. |
+| About | Renderização do título, conteúdo textual e imagem com texto alternativo. |
+| SpecialtyCard | Exibição, expansão e recolhimento da descrição, incluindo os estados acessíveis. |
+| Footer | Renderização dos conteúdos e links do rodapé. |
 
-**Resultado:** os três arquivos de teste foram executados com sucesso, totalizando 3 testes aprovados.
+**Resultado da última execução:** 8 testes aprovados em 4 arquivos de teste.
 
-Para executar os testes:
+Para executar os testes em modo de desenvolvimento:
 
 ```bash
 npm run test
@@ -98,76 +113,73 @@ Para executar todos os testes uma única vez:
 npm run test:run
 ```
 
-## 🏗️ Build de produção
+## Build de produção
 
-Para gerar a versão otimizada da aplicação:
+Para gerar a versão otimizada:
 
 ```bash
 npm run build
 ```
 
-Para executar localmente a versão de produção após a build:
+Para executar localmente a versão de produção:
 
 ```bash
 npm run start
 ```
 
-## 🌐 Deploy
+A última execução local do comando `npm run build` foi concluída com sucesso, incluindo a verificação de TypeScript e a geração das rotas estáticas.
 
-A aplicação foi preparada para publicação na Vercel.
+## Deploy
 
-Para realizar o deploy:
+A aplicação foi configurada para publicação na Vercel.
 
-1. Acesse [Vercel](https://vercel.com/).
-2. Entre na sua conta e selecione a opção de adicionar um novo projeto.
-3. Importe o repositório do GitHub.
-4. Confira as configurações de build e instalação.
-5. Inicie o deploy.
-6. Após a conclusão, acesse o endereço público disponibilizado pela plataforma.
-
-A Vercel também permite gerar Preview Deployments para validar alterações antes de disponibilizá-las na versão principal.
-
-**Link da aplicação:** https://abrigo-de-si.vercel.app
-
+**Aplicação publicada:** https://desafio-lacrei-saude-juliana-two.vercel.app/
 **Repositório:** https://github.com/Julianafrego/desafio-frontend-lacrei-saude
 
-## ↩️ Estratégia de rollback
+A Vercel permite a integração com o GitHub para realizar deployments a partir das atualizações do repositório, além de disponibilizar versões de preview para validação.
 
-Em caso de problemas após uma atualização, a estratégia de rollback consiste em restaurar uma versão anterior estável da aplicação por meio da plataforma Vercel.
+## Estratégia de rollback
 
-A plataforma mantém o histórico de deployments, permitindo identificar versões anteriores e realizar a restauração da versão desejada.
+Em caso de problemas após uma atualização, a estratégia de rollback consiste em restaurar uma versão anterior estável por meio do histórico de deployments da Vercel.
 
-Também é possível utilizar os Preview Deployments para validar novas alterações antes de promovê-las para produção, reduzindo o risco de disponibilizar funcionalidades com problemas.
+As versões de preview também podem ser utilizadas para validar alterações antes de sua disponibilização em produção.
 
-## ♿ Acessibilidade e responsividade
+## Acessibilidade e responsividade
 
-Durante o desenvolvimento, foram considerados aspectos importantes para tornar a experiência mais inclusiva:
+Durante o desenvolvimento, foram considerados os seguintes aspectos:
 
-- Utilização de elementos HTML semânticos.
-- Identificação de regiões de navegação.
-- Aplicação de atributos ARIA quando necessários.
+- Uso de elementos HTML semânticos e hierarquia adequada de títulos.
+- Identificação das regiões de navegação.
+- Skip link para acesso direto ao conteúdo principal.
+- Atributos ARIA para estados e controles interativos.
 - Textos alternativos para imagens.
-- Estados de expansão e recolhimento identificados por atributos acessíveis.
-- Elementos interativos utilizáveis por teclado.
-- Adaptação da interface para diferentes tamanhos de tela.
+- Navegação por teclado e indicadores de foco.
+- Fechamento do menu mobile com Escape e gerenciamento do foco.
+- Contraste de cores e estados de interação.
+- Adaptação da interface para dispositivos móveis e desktops.
 
-A aplicação também foi avaliada com o Lighthouse, considerando os critérios de acessibilidade e performance propostos no desafio.
+### Avaliação com Lighthouse
 
-## 🤖 Uso de IA e Refatoração
+Resultados reais da avaliação realizada:
+
+| Métrica | Resultado | Critério do desafio |
+|---|---:|---:|
+| Acessibilidade | 90/100 | ≥ 90 |
+| Performance | 78/100 | ≥ 80 |
+
+## Uso de inteligência artificial
 
 O ChatGPT foi utilizado como ferramenta de apoio durante o desenvolvimento, principalmente para:
 
-- Auxiliar na construção e organização das interfaces e componentes.
-- Esclarecer dúvidas sobre Next.js, React, TypeScript e Styled-Components.
-- Apoiar a elaboração dos testes unitários com Vitest e React Testing Library.
-- Investigar problemas encontrados durante a implementação e sugerir possíveis soluções.
-- Revisar aspectos de acessibilidade, semântica HTML e utilização de atributos ARIA.
-- Auxiliar na análise de erros e na melhoria da organização do código.
+- Esclarecimento de dúvidas sobre Next.js, React, TypeScript e Styled-Components.
+- Apoio na organização e refatoração de componentes.
+- Elaboração e revisão de testes unitários.
+- Investigação de erros durante a implementação.
+- Revisão de aspectos de acessibilidade, semântica HTML e atributos ARIA.
+- Apoio na análise de desempenho e organização do código.
 
-As sugestões geradas pela ferramenta foram analisadas e adaptadas ao contexto do projeto. Durante as revisões, foram identificados pontos que precisaram de ajustes, especialmente relacionados à estrutura dos testes, à semântica dos elementos e à acessibilidade das interações.
-
-A implementação final foi revisada e validada por meio da execução dos testes e da build de produção.
+As sugestões foram analisadas, adaptadas e verificadas durante o desenvolvimento. A implementação foi validada por meio de testes automatizados e build de produção.
 
 ---
 
-Desenvolvido como parte do **Desafio Técnico – Front-end | Lacrei Saúde**.
+**Desenvolvido como parte do Desafio Técnico – Front-end | Lacrei Saúde.**
